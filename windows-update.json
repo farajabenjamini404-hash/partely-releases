@@ -3,10 +3,9 @@
     "platform":  "windows",
     "applicationId":  "com.partely.desktop",
     "channel":  "stable",
-    "version":  "1.2.0",
-    "downloadUrl":  "https://github.com/farajabenjamini404-hash/partely-releases/releases/download/v1.2.0/Partely-1.2.0.msi",
-    "sha256":  "c70db1500f5d6538dcfc8fce7651830d7a7f19fdd61f071ead3d57544cf91f38",
-    "releaseNotes":  "Admin console security (cookie sessions, MFA, idle timeout). Sync timeout and permanent-failure handling. Inventory value follows the edited purchase price.",
+    "version":  "1.2.1",
+    "downloadUrl":  "https://github.com/farajabenjamini404-hash/partely-releases/releases/download/v1.2.1/Partely-1.2.1.msi",
+    "sha256":  "5a7c25501be455ef73731f706b194279f8e36c81ab049a27f2790a7fb9638719",
+    "releaseNotes":  "Delete customers from their details page while sales history stays safe, and customers added during a sale now link correctly to their purchase history. Also fixed the Windows crash when adding a part to inventory and corrected Android customer totals for returns and cancelled sales.",
     "mandatory":  false
 }
-
