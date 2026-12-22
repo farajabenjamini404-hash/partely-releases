@@ -3,10 +3,10 @@
     "platform":  "android",
     "applicationId":  "com.partely",
     "channel":  "stable",
-    "versionCode":  23,
-    "versionName":  "1.5.9",
-    "downloadUrl":  "https://github.com/farajabenjamini404-hash/partely-releases/releases/download/v1.5.9/partely-v1.5.9-vc23.apk",
-    "sha256":  "a302e3900fc6e857ec652b06afd855206f855d82609e68e2dc285faacf108933",
-    "releaseNotes":  "Admin console security (cookie sessions, MFA, idle timeout). Sync timeout and permanent-failure handling. Inventory value follows the edited purchase price.",
+    "versionCode":  25,
+    "versionName":  "1.6.0",
+    "downloadUrl":  "https://github.com/farajabenjamini404-hash/partely-releases/releases/download/v1.6.0/partely-v1.6.0-vc25.apk",
+    "sha256":  "2c309dcfd271176c41a3b5cffbb8a64a010c3601e7ab8cb39598199e1c68dd57",
+    "releaseNotes":  "Delete customers from their details page while sales history stays safe, and customers added during a sale now link correctly to their purchase history. Also fixed the Windows crash when adding a part to inventory and corrected Android customer totals for returns and cancelled sales.",
     "mandatory":  false
 }
